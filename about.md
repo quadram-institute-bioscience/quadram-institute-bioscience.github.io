@@ -39,4 +39,9 @@ Source for this website is available on [Github](https://github.com/quadram-inst
 
 Looking for our logos? You can find them on our [branding page]({{ site.baseurl }}/assets/branding/qi-logos/).
 
+---
+
+Funded by UKRI
+
+[![UKRI]({{ site.baseurl }}/images/ukri-small.png)](https://www.ukri.org/)
 
