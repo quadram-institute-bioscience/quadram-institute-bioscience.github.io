@@ -22,6 +22,12 @@ We support QIB research groups across the full data lifecycle — from raw seque
 
 We release our tools and pipelines openly, packaging them for easy installation through community channels such as Bioconda and the Galaxy Toolshed, so the wider research community can benefit from and build on our work.
 
+## Funding
+
+Our work is supported by the [Biotechnology and Biological Sciences Research Council (BBSRC)](https://www.ukri.org/councils/bbsrc/).
+
+[![BBSRC]({{ site.baseurl }}/images/bbsrc-small.png)](https://www.ukri.org/councils/bbsrc/)
+
 ## Website
 
 This website was developed starting from a theme by [www.zerostatic.io](https://www.zerostatic.io),
@@ -33,4 +39,9 @@ Source for this website is available on [Github](https://github.com/quadram-inst
 
 Looking for our logos? You can find them on our [branding page]({{ site.baseurl }}/assets/branding/qi-logos/).
 
+---
+
+Funded by UKRI
+
+[![UKRI]({{ site.baseurl }}/images/ukri-small.png)](https://www.ukri.org/)
 

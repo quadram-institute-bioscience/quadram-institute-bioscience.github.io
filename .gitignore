@@ -13,6 +13,8 @@ Gemfile.lock
 
 # Temporary files
 tmp
+__pycache__/
+*.py[cod]
 .DS_Store
 Desktop.ini
 ._*
