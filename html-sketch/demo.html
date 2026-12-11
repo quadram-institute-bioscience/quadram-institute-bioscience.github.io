@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/tokens/colors.css">
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/tokens/typography.css">
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/tokens/base.css">
+<link rel="stylesheet" href="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,300;0,400;0,500;0,700;1,300;1,500&amp;family=Exo+2:wght@300;400;500;700&amp;family=Barlow:ital,wght@0,300;0,400;0,500;0,700;1,400&amp;family=Barlow+Semi+Condensed:wght@800;900&amp;display=swap">
+<script src="_ds/quadram-institute-design-system-b317f06a-fb1f-4971-b654-0b9966c910fd/_ds_bundle.js"></script>
+<style>
+body{margin:0;background:#F0F1F1;color:#2F3D46}
+a{color:#097E74}
+a:hover{color:#2F3D46}
+.gf-scope{--font-display:var(--gf-display,"Saira"),sans-serif;--font-body:"Barlow",sans-serif;--font-data:"Barlow Semi Condensed","Barlow",sans-serif}
+</style>
+</helmet>
+
+<div class="gf-scope" style="--gf-display: {{ displayFamily }}; font-family: 'Barlow', sans-serif; color: #2F3D46; background: #F0F1F1; min-height: 100vh;">
+
+  <section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 48px; display: flex; flex-direction: column; gap: 32px;">
+    <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
+      <div style="font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #097E74;">Font matching · Google Fonts</div>
+      <h1 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 48px; line-height: 1.08; letter-spacing: -0.01em;">Public substitutes for the QIB brand faces</h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #45535B; text-wrap: pretty;">The brand uses FS Sinclair (Fontsmith) for headings and DIN for body, labels and data. Both are commercial licences. The pairings below are free on Google Fonts under the SIL Open Font Licence.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
+      <sc-for list="{{ roles }}" as="r" hint-placeholder-count="3">
+        <div style="background: #FFFFFF; border-top: 4px solid #097E74; padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+          <div style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6B72;">{{ r.role }}</div>
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <div style="font-size: 14px; color: #5C6B72;">Brand: {{ r.brand }}</div>
+            <div style="font-family: var(--gf-display, 'Saira'), sans-serif; font-size: 28px; font-weight: 500; line-height: 1.2;">{{ r.match }}</div>
+            <div style="font-size: 14px; color: #5C6B72;">Weights: {{ r.weights }}</div>
+          </div>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; text-wrap: pretty;">{{ r.why }}</p>
+          <div style="font-size: 14px; color: #45535B; border-top: 1px solid #E2E5E6; padding-top: 12px;">Alternative: {{ r.alt }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <sc-if value="{{ showComparison }}" hint-placeholder-val="{{ true }}">
+    <section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 64px; display: flex; flex-direction: column; gap: 16px;">
+      <h2 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 28px;">Side by side</h2>
+      <p style="margin: 0; font-size: 15px; color: #45535B;">Left column renders the licensed brand files for reference only. Right column is the Google Fonts substitute.</p>
+      <div style="background: #FFFFFF; display: grid; grid-template-columns: 140px minmax(0,1fr) minmax(0,1fr);">
+        <div style="padding: 12px 20px; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6B72; border-bottom: 1px solid #C9CFD1;">Role</div>
+        <div style="padding: 12px 20px; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6B72; border-bottom: 1px solid #C9CFD1;">Brand (licensed)</div>
+        <div style="padding: 12px 20px; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #097E74; border-bottom: 1px solid #C9CFD1;">Google Fonts</div>
+
+        <div style="padding: 20px; font-size: 14px; color: #5C6B72; border-bottom: 1px solid #E2E5E6;">Title · 44 Regular</div>
+        <div style="padding: 20px; font-family: 'FS Sinclair'; font-weight: 400; font-size: 44px; line-height: 1.1; border-bottom: 1px solid #E2E5E6;">Food, microbes and health</div>
+        <div style="padding: 20px; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 400; font-size: 44px; line-height: 1.1; border-bottom: 1px solid #E2E5E6;">Food, microbes and health</div>
+
+        <div style="padding: 20px; font-size: 14px; color: #5C6B72; border-bottom: 1px solid #E2E5E6;">Subtitle · 24 Light</div>
+        <div style="padding: 20px; font-family: 'FS Sinclair'; font-weight: 300; font-size: 24px; line-height: 1.3; border-bottom: 1px solid #E2E5E6;">Understanding how the gut microbiome shapes lifelong health</div>
+        <div style="padding: 20px; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 300; font-size: 24px; line-height: 1.3; border-bottom: 1px solid #E2E5E6;">Understanding how the gut microbiome shapes lifelong health</div>
+
+        <div style="padding: 20px; font-size: 14px; color: #5C6B72; border-bottom: 1px solid #E2E5E6;">Body · 16 Regular</div>
+        <div style="padding: 20px; font-family: 'DIN'; font-size: 16px; line-height: 1.6; border-bottom: 1px solid #E2E5E6;">Our researchers study the interactions between food, the microbes that live in and on us, and human health, from the lab bench to clinical trials.</div>
+        <div style="padding: 20px; font-family: 'Barlow', sans-serif; font-size: 16px; line-height: 1.6; border-bottom: 1px solid #E2E5E6;">Our researchers study the interactions between food, the microbes that live in and on us, and human health, from the lab bench to clinical trials.</div>
+
+        <div style="padding: 20px; font-size: 14px; color: #5C6B72;">Data · Black</div>
+        <div style="padding: 20px; font-family: 'DIN Alternate'; font-weight: 900; font-size: 56px; line-height: 1; color: #097E74;">2,048</div>
+        <div style="padding: 20px; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: #097E74;">2,048</div>
+      </div>
+    </section>
+  </sc-if>
+
+  <section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-direction: column; gap: 16px;">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+      <h2 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 28px;">Mock page</h2>
+      <div style="font-size: 14px; color: #5C6B72;">Google Fonts only</div>
+    </div>
+
+    <div style="background: #FFFFFF; box-shadow: 0 1px 2px rgba(47,61,70,.08), 0 8px 32px rgba(47,61,70,.08); overflow: hidden;">
+      <header style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 40px; border-bottom: 1px solid #E2E5E6; flex-wrap: wrap;">
+        <img src="assets/QI-logo.png" alt="Quadram Institute" style="height: 56px; width: auto; display: block;">
+        <nav style="display: flex; gap: 28px; flex-wrap: wrap; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px;">
+          <a href="#" style="color: #2F3D46; text-decoration: none;">Research</a>
+          <a href="#" style="color: #2F3D46; text-decoration: none;">Clinical trials</a>
+          <a href="#" style="color: #2F3D46; text-decoration: none;">Facilities</a>
+          <a href="#" style="color: #2F3D46; text-decoration: none;">News</a>
+          <a href="#" style="color: #2F3D46; text-decoration: none;">About</a>
+        </nav>
+      </header>
+
+      <div style="background: #2F3D46; color: #F0F1F1; padding: 80px 40px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; align-items: end;">
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #B6BE00;">
+            <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.DiamondMark" size="10" color="#B6BE00" filled="{{ true }}" hint-size="10px,10px"></x-import>
+            <span>Food, microbiome &amp; health</span>
+          </div>
+          <h1 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 64px; line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance;">Delivering healthier lives through food and microbes</h1>
+          <p style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 300; font-size: 22px; line-height: 1.4; color: #E2E5E6; max-width: 620px;">Research spanning the gut microbiome, food safety and nutrition, from Norwich Research Park.</p>
+        </div>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end;">
+          <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Button" variant="impact" size="lg" hint-size="160px,48px">Explore research</x-import>
+          <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Button" variant="inverse" size="lg" hint-size="160px,48px">Join a trial</x-import>
+        </div>
+      </div>
+
+      <div style="padding: 48px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; border-bottom: 1px solid #E2E5E6;">
+        <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Stat" value="00" label="Placeholder metric" accent="dark-green" hint-size="100%,96px"></x-import>
+        <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Stat" value="00" label="Placeholder metric" accent="cerulean" hint-size="100%,96px"></x-import>
+        <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Stat" value="00" label="Placeholder metric" accent="acid-green" hint-size="100%,96px"></x-import>
+      </div>
+
+      <div style="padding: 56px 40px; display: flex; flex-direction: column; gap: 28px; background: #F0F1F1;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #097E74;">Latest</div>
+          <h2 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 40px; line-height: 1.1;">News and features</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
+          <sc-for list="{{ news }}" as="n" hint-placeholder-count="3">
+            <x-import component-from-global-scope="QuadramInstituteDesignSystem_b317f0.Card" variant="accent-top" padding="28px" hint-size="100%,220px">
+              <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #5C6B72;">{{ n.tag }}</div>
+                <h3 style="margin: 0; font-family: var(--gf-display, 'Saira'), sans-serif; font-weight: 500; font-size: 22px; line-height: 1.25;">{{ n.title }}</h3>
+                <p style="margin: 0; font-family: 'Barlow', sans-serif; font-size: 16px; line-height: 1.55; color: #45535B;">{{ n.body }}</p>
+                <a href="#" style="font-weight: 500; font-size: 15px;">Read more</a>
+              </div>
+            </x-import>
+          </sc-for>
+        </div>
+      </div>
+
+      <footer style="background: #2F3D46; color: #C9CFD1; padding: 32px 40px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px;">
+        <span>Quadram Institute Bioscience · Norwich Research Park</span>
+        <span>Set in {{ displayName }} and Barlow</span>
+      </footer>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;titleFont&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Saira&quot;,&quot;Exo 2&quot;],&quot;default&quot;:&quot;Saira&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showComparison&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const alt = this.props.titleFont ?? "Saira";
+    return {
+      displayFamily: `"${alt}"`,
+      displayName: alt,
+      showComparison: this.props.showComparison ?? true,
+      roles: [
+        { role: "Titles", brand: "FS Sinclair", match: "Saira", weights: "500 Medium, 700 Bold", why: "Superelliptical, squared-off rounds and open apertures, the closest free match to Sinclair's technical-geometric character.", alt: "Exo 2 (more stylised), Lexend (softer)" },
+        { role: "Subtitles", brand: "FS Sinclair Light", match: "Saira Light", weights: "300 Light, 300 Italic", why: "Keeps subtitles in the display family, as the brand does. The light weight holds up well at 20–28px.", alt: "Exo 2 Light" },
+        { role: "Body, labels, data", brand: "DIN / DIN Alternate", match: "Barlow", weights: "400, 500, 700; Semi Condensed 800 for figures", why: "Drawn after DIN-style road signage: similar proportions, straight terminals and tabular-friendly figures.", alt: "D-DIN (free OFL download from Datto, not on Google Fonts)" }
+      ],
+      news: [
+        { tag: "Microbiome", title: "Mapping the infant gut in the first year of life", body: "A longitudinal study tracking how early diet shapes microbial communities." },
+        { tag: "Food safety", title: "Genomic surveillance of foodborne pathogens", body: "Rapid sequencing helps public health teams trace outbreaks sooner." },
+        { tag: "Clinical trials", title: "Volunteers sought for a dietary fibre study", body: "Healthy adults aged 40–65 are invited to take part in a 12-week trial." }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
